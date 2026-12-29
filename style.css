@@ -150,3 +150,5 @@ footer{background:#fff;color:var(--ink);border-top:1px solid var(--line);font-si
 @media(min-width:900px){.sum{max-height:calc(100vh - 104px);overflow:auto}}
 @media(max-width:899px){.og{grid-template-columns:minmax(0,1fr)}.sum{position:static;padding:22px 18px}}@media(max-width:560px){fieldset li{padding:14px;gap:12px}.st{grid-template-columns:40px 44px 40px}.st button{width:40px}[data-page=order] .bar{display:none}}
 @media(max-width:860px){header .nb{display:none!important}}
+
+.proof .sec{margin-bottom:0}.alsoc{margin:18px 0 clamp(44px,5vw,68px);color:var(--soft)}.alsoc b{color:var(--blue)}
