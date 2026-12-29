@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://www.netsys.com.mt/sitemap.xml
