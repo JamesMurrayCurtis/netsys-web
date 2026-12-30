@@ -165,3 +165,4 @@ button.btn.out{background:#fff}button.btn.out:hover{background:var(--mist)}.acc 
 @media(min-width:1000px){.more .tiles{grid-template-columns:repeat(6,minmax(0,1fr))}}
 #ai .btns{margin-top:0;padding-bottom:32px}#ai .g3{padding-bottom:0;margin-bottom:24px}
 .bc{font-size:15px;color:var(--soft);margin-bottom:12px}.bc a{color:inherit;text-underline-offset:3px}.bc a:hover{color:var(--blue)}
+.hp{position:absolute;left:-9999px;height:1px;overflow:hidden}.ferr,#o-err{color:#b3261e}.ferr:empty{display:none}.sent{background:var(--mist);border-radius:16px;padding:32px 28px;align-self:start}.sent h2{margin:0 0 10px}.sent h2:focus{outline:0}.sent p{margin:0}button.btn[disabled]{opacity:.6;cursor:default}
