@@ -173,3 +173,5 @@ button.btn.out{background:#fff}button.btn.out:hover{background:var(--mist)}.acc 
 @keyframes ring{0%{transform:scale(1);opacity:.6}100%{transform:scale(3.4);opacity:0}}.map .link.out{opacity:.6}
 
 .quals{list-style:none;padding:0;margin:18px 0 0}.quals li{display:grid;grid-template-columns:104px 1fr;gap:16px;padding:14px 0;border-top:1px solid var(--line)}
+
+.gd .bl{margin:14px 0 0;padding-left:1.2em;list-style:disc}.gd .bl li{padding:4px 0}.gd .bl li::marker{color:var(--blue)}.tw{overflow-x:auto;margin-top:18px}.gd table{border-collapse:collapse;width:100%;min-width:480px}.gd th,.gd td{text-align:left;vertical-align:top;padding:13px 16px 13px 0;border-top:1px solid var(--line)}.gd thead th{border-top:0;font-size:15px;color:var(--soft);font-weight:600}.gd tbody th{white-space:nowrap}.gd .note{margin-top:34px}
